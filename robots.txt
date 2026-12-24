@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://test.muchyweb.com/sitemap.xml
